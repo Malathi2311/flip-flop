@@ -14,7 +14,7 @@ Players flip cards to find matching pairs. The game tracks the number of moves, 
 
 
 
-## 🚀 How to Play
+## How to Play
 1. Open the game in your browser.
 2. Click on a card to flip it.
 3. Try to find its matching pair.
